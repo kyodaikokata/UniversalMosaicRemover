@@ -1,0 +1,7 @@
+UMR invisible surface — adaptation of the BLEND example in Alpha Blend Mode Test.
+Original: Ed Mackey, © 2018 Analytical Graphics, Inc.
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AlphaBlendModeTest
+License for this adapted material: CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Changes: removed mesh and textures, fixed the alpha factor to zero and made the surface unlit.
+This template contains no third-party mesh, texture or cooked Unreal shader data.

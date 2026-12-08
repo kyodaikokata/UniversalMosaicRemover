@@ -1,0 +1,12 @@
+/dist/
+**/bin/
+**/obj/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.user
+.vs/
+*.bak
+.effecttool/
+local-runtime.txt
+loader-path.txt

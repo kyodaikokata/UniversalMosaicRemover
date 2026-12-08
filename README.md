@@ -1,0 +1,35 @@
+# Universal Mosaic Remover
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+Universal Mosaic Remover is a Windows x64 tool for finding and disabling mosaic effects applied while a game is running. Its interface supports English, Simplified Chinese, Japanese and Korean.
+
+**What can it remove?** A separate shader, material, overlay or dedicated mesh can sometimes be disabled to reveal the artwork beneath it. If the mosaic is baked into a 2D illustration, sprite, video frame or 3D texture, the original pixels are unavailable. The tool also cannot reconstruct geometry omitted from a 3D model.
+
+## Engine support
+
+| Engine | Scope |
+| --- | --- |
+| Unity | Scans serialized assets and bundles for shaders and materials with supported edit rules. |
+| Unreal Engine 4 / 5 | Inspects supported PAK and IoStore layouts. Available methods depend on the build and can include material redirects, component or mesh edits, and optional material lookups in verified executables. |
+| Godot | Scans standalone PCK archives for supported 2D canvas shaders. |
+| RPG Maker | MV and MZ support selected event and shader edits. XP, VX, VX Ace and 2000/2003 support engine detection only. |
+| RPG Developer Bakin | Scans supported BKNPAK archives for separate PNG overlays. |
+
+## Use
+
+1. Drag the game folder into the path field and scan it.
+2. Review the asset path and proposed edit. Select one or more available methods and click **Apply selected**. Name matches alone do not establish what an asset draws.
+3. Check the same scene in the game. Close the game before applying or restoring changes. The tool keeps backups beside modified files and provides a restore action.
+
+## Build from source
+
+On Windows x64, install the .NET 10 SDK and 64-bit Python 3.13 with the Windows Python launcher. Run these commands from the repository root. Setup installs the Python dependencies into a local virtual environment.
+
+~~~powershell
+.\build.ps1
+.\dist\runtime\Setup.cmd
+& ".\dist\Universal Mosaic Remover.exe"
+~~~
+
+The project code uses the [MIT License](LICENSE). The bundled glTF material template has separate [CC BY 4.0 attribution](src/materials/NOTICE.txt).

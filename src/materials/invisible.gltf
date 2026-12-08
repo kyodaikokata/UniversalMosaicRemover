@@ -1,0 +1,28 @@
+{
+  "asset": {
+    "version": "2.0",
+    "copyright": "Alpha Blend Mode Test © 2018 Analytical Graphics, Inc. Adaptation under CC BY 4.0. See NOTICE.txt."
+  },
+  "extensionsUsed": [
+    "KHR_materials_unlit"
+  ],
+  "materials": [
+    {
+      "name": "UMR_Invisible",
+      "alphaMode": "BLEND",
+      "extensions": {
+        "KHR_materials_unlit": {}
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      }
+    }
+  ]
+}

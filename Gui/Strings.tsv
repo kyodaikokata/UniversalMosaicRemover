@@ -1,0 +1,131 @@
+language	界面语言	表示言語	Language	표시 언어
+game	游戏目录	ゲームフォルダー	Game folder	게임 폴더
+browse	浏览…	参照…	Browse…	찾아보기…
+drop	将游戏文件夹拖到这里，或粘贴路径后按 Enter	ゲームフォルダーをここにドロップ、またはパスを入力して Enter	Drop a game folder here, or paste its path and press Enter	게임 폴더를 여기에 놓거나 경로를 입력하고 Enter를 누르세요
+source	UE4SS 来源目录	UE4SS のコピー元	UE4SS source folder	UE4SS 원본 폴더
+optional	首次安装 Unreal 模块时使用	Unreal 用モジュールの初回導入時に使用	Used when installing the Unreal module for the first time	Unreal 모듈을 처음 설치할 때 사용
+scan	定位资源	リソースを検索	Scan assets	리소스 검색
+apply	应用所选	選択項目を適用	Apply selected	선택 항목 적용
+restore	还原上次修改	前回の変更を元に戻す	Undo last change	최근 변경 복원
+results	处理结果	実行結果	Results	처리 결과
+ready	请选择游戏目录	ゲームフォルダーを選んでください	Choose a game folder	게임 폴더를 선택하세요
+busy	处理中…	処理中…	Working…	처리 중…
+done	已完成	完了	Completed	완료
+failed	操作未完成	処理に失敗しました	Operation failed	작업 실패
+bad	请拖入或选择一个有效文件夹	有効なフォルダーを1つ指定してください	Choose or drop one existing folder	사용 가능한 폴더 하나를 선택하거나 놓으세요
+engine	游戏引擎	ゲームエンジン	Engine	게임 엔진
+data	资源目录	リソースフォルダー	Asset folder	리소스 폴더
+actor	蓝图类	ブループリントクラス	Blueprint class	블루프린트 클래스
+material	材质	マテリアル	Material	머티리얼
+indexed	已索引文件	索引内のファイル	Indexed files	색인 파일
+shader	着色器	シェーダー	Shader	셰이더
+mask	可修改的颜色掩码	変更可能なカラーマスク	Editable color masks	수정 가능한 색상 마스크
+containers	资源包	リソースパッケージ	Containers	리소스 패키지
+errors	读取错误	読み取りエラー	Read errors	읽기 오류
+matches	匹配的着色器	該当するシェーダー	Matching shaders	일치하는 셰이더
+writes	已写入文件	書き込んだファイル	Files written	기록한 파일
+backup	备份目录	バックアップ先	Backup folder	백업 폴더
+mod	模块目录	Mod フォルダー	Module folder	모듈 폴더
+none	没有匹配的处理对象	処理対象が見つかりません	No matching targets	일치하는 처리 대상이 없습니다
+unchanged	没有待还原的修改	元に戻す変更はありません	No changes to undo	복원할 변경 사항이 없습니다
+restored	已还原	元に戻しました	Changes restored	복원했습니다
+closeGame	请保存并退出游戏，再应用或还原	ゲームを保存して終了してから実行してください	Save and close the game before applying or restoring changes	게임을 저장하고 종료한 후 적용하거나 복원하세요
+oneGame	请选择单款游戏的目录。匹配数量	ゲームを1つ指定してください。検出数	Select a single game folder. Matches	게임 하나의 폴더를 선택하세요. 검색 결과 수
+needLoader	需要已安装的 UE4SS 或选择本地 UE4SS v3 的 Win64 来源目录	UE4SS を導入するか、UE4SS v3 の Win64 コピー元を選んでください	Install UE4SS or select a local UE4SS v3 Win64 source folder	UE4SS를 설치하거나 로컬 UE4SS v3 Win64 원본 폴더를 선택하세요
+loaderConflict	UE4SS 来源文件缺失或目标同名文件已存在	UE4SS のコピー元ファイルがないか、同名のファイルが既にあります	UE4SS source file missing or destination already exists	UE4SS 원본 파일이 없거나 대상 파일이 이미 있습니다
+proxy	无法识别 UE4SS 代理	UE4SS プロキシを認識できません	Unrecognized UE4SS proxy	UE4SS 프록시를 인식할 수 없습니다
+busyGame	此游戏已有另一项修改正在运行	このゲームでは別の変更処理が進行中です	Another operation is modifying this game	이 게임에 다른 변경 작업이 진행 중입니다
+backupError	备份校验失败	バックアップの検証に失敗しました	Backup verification failed	백업 검증 실패
+modified	文件已经被其他程序修改	別のプログラムがファイルを変更しました	Another program changed the file	다른 프로그램이 파일을 변경했습니다
+preserved	检测到后续修改，已保留	後から加えられた変更を保持しました	Later changes detected and preserved	이후 변경 사항을 발견해 보존했습니다
+verify	生成文件未通过 Shader 回读校验	書き込み後のシェーダー検証に失敗しました	Shader read-back verification failed	셰이더 다시 읽기 검증에 실패했습니다
+setup	请先运行 Setup.cmd 安装 Python 依赖。	先に Setup.cmd を実行して Python の依存パッケージを導入してください。	Run Setup.cmd to install the Python dependencies.	먼저 Setup.cmd를 실행해 Python 의존성을 설치하세요.
+read	已读取	読み取り済み	Read	읽음
+footer	仅读取 PAK 页脚	PAK フッターのみ	PAK footer only	PAK 푸터만 읽음
+details	诊断信息	診断情報	Diagnostics	진단 정보
+profile	适配方案	適用プロファイル	Game profile	게임 프로필
+launcher	请用此快捷方式启动游戏	このショートカットから起動	Launch using this shortcut	이 바로 가기로 실행
+noWrites	本次没有文件变更	今回のファイル変更はありません	No files changed this time	이번에 변경된 파일이 없습니다
+launch	按游戏默认设置启动	標準設定で起動	Launch with game defaults	게임 기본 설정으로 실행
+dx11	DX11 重试	DX11 で再試行	Retry with DX11	DX11로 재시도
+runtimeScan	索引中未找到候选。应用后将在游戏运行时匹配专用材质。	索引に候補がありません。適用後、ゲーム内で専用マテリアルを検索します。	No indexed candidates. Apply to look for dedicated materials in game.	색인에 후보가 없습니다. 적용 후 게임에서 전용 머티리얼을 검색합니다.
+version	Unreal 引擎版本	Unreal Engine バージョン	Unreal Engine version	Unreal 엔진 버전
+unknown	未能从游戏程序确认	実行ファイルから特定できません	Unknown from game executable	실행 파일에서 확인할 수 없음
+retry	游戏日志确认默认渲染器启动失败，已用 DX11 重试一次。	標準レンダラーの起動失敗を確認し、DX11 で一度再試行しました。	The game logged a renderer startup failure. Retried once with DX11.	기본 렌더러 시작 실패가 확인되어 DX11로 한 번 다시 시도했습니다.
+noNative	此游戏未找到可直接修改的原生开关。	直接変更できるゲーム内設定が見つかりません。	No supported native game setting was found.	직접 변경할 수 있는 게임 설정을 찾지 못했습니다.
+siblingBackup	原文件备份	元ファイルのバックアップ	Original file backup	원본 파일 백업
+godotVersion	Godot 引擎版本	Godot バージョン	Godot version	Godot 버전
+editable	可清除的 Shader	除去できるシェーダー	Editable shader	제거 가능한 셰이더
+patched	已清除的 Shader	処理済みシェーダー	Patched shader	이미 처리된 셰이더
+unsupportedShader	已定位，暂不支持修改	検出済み・編集未対応	Located, editing unsupported	감지됨 · 수정 미지원
+rpgLegacy	已识别旧版 RPG Maker；此版本仅支持引擎识别。	旧版 RPG Maker を検出しました。この版はエンジン判定のみ対応しています。	Legacy RPG Maker detected. This version supports engine detection only.	구형 RPG Maker가 감지되었습니다. 이 버전은 엔진 식별만 지원합니다.
+rpgEdit	可处理的效果	処理できる効果	Editable effect	수정 가능한 효과
+rpgPatched	已处理的效果	処理済みの効果	Patched effect	처리된 효과
+nameHint	仅名称命中（只读）	名前のみ一致（読み取り専用）	Name-only match (read-only)	이름만 일치 (읽기 전용)
+bakinOuter	已索引的资源条目	索引済みリソース	Indexed resources	색인된 리소스
+bakinInner	项目包条目	プロジェクトパック項目	Project archive entries	프로젝트 패키지 항목
+encryptedIndex	资源索引已使用 AES-256 加密，读取需要匹配的密钥。	リソース索引は AES-256 で暗号化されています。読み取りには対応する鍵が必要です。	The resource index is encrypted with AES-256. A matching key is required.	리소스 인덱스가 AES-256으로 암호화되어 있습니다. 해당 키가 필요합니다.
+unsupportedIndex	当前版本无法解析此资源索引。	このバージョンではこの索引形式を読み取れません。	This version cannot parse this resource index.	현재 버전에서는 이 리소스 인덱스를 읽을 수 없습니다.
+invalidIndex	资源索引结构异常，请核对游戏文件是否完整。	索引の構造が不正です。ゲームファイルの整合性を確認してください。	Invalid index structure. Verify the game files.	인덱스 구조가 올바르지 않습니다. 게임 파일의 무결성을 확인하세요.
+unreadIndex	资源索引读取失败，详见括号内的原因。	索引の読み取りに失敗しました。詳細は括弧内を参照してください。	Resource index could not be read. See the details in parentheses.	리소스 인덱스를 읽지 못했습니다. 괄호 안의 내용을 확인하세요.
+partialScan	部分资源索引未能读取，扫描结果不完整。	一部の索引を読み取れず、スキャン結果は不完全です。	Some resource indexes could not be read. Scan results are incomplete.	일부 인덱스를 읽을 수 없어 스캔 결과가 불완전합니다.
+readSigned	索引已读取，签名未经验证。	索引を読み取りました。署名は未検証です。	Index read. Signature was not verified.	인덱스를 읽었습니다. 서명은 확인하지 않았습니다.
+stencilPass	可禁用的模板写入通道	無効化できるステンシル書き込みパス	Stencil writer passes to disable	비활성화할 스텐실 쓰기 패스
+searchAssets	搜索名称或资源路径（含其他 Shader）	名前・パスを検索（他のシェーダーも含む）	Search names or paths, including other shaders	이름 또는 경로 검색 (다른 셰이더 포함)
+allAssets	显示全部	すべて表示	Show all	전체 표시
+selectedCount	已选	選択数	Selected	선택됨
+assetName	名称	名前	Name	이름
+classification	分类	分類	Category	분류
+editState	修改方式	編集可否	Availability	수정 가능 여부
+assetPath	资源路径	リソースパス	Asset path	리소스 경로
+recommended	推荐	推奨	Recommended	추천
+suspect	疑似	候補	Suspected	의심
+otherAsset	其他	その他	Other	기타
+canEdit	可勾选	選択可	Selectable	선택 가능
+inspectOnly	仅供检查	参照のみ	Inspect only	검토 전용
+disablePasses	禁用整个 Shader	シェーダー全体を無効化	Disable entire shader	전체 셰이더 비활성화
+noShaderRule	无可用写入规则	書き込み規則なし	No write rule	적용할 규칙 없음
+shaderWritten	已修改 Shader	変更済みシェーダー	Modified shader	수정된 셰이더
+shaderSkipped	已跳过（当前无可写项）	スキップ（変更可能な項目なし）	Skipped (no writable target)	건너뜀 (수정 가능 항목 없음)
+launchRhi	启动游戏	ゲームを起動	Launch game	게임 실행
+rendererDefault	游戏默认（启动失败时尝试 DX11）	既定（起動失敗時は DX11）	Game default (DX11 on RHI failure)	게임 기본값 (RHI 실패 시 DX11)
+rendererFallback	DX11 兼容启动	DX11 互換モード	DX11 compatibility	DX11 호환 모드
+shaderPlatforms	清单中的着色平台	マニフェストのシェーダー形式	Packaged shader platforms	패키지 셰이더 플랫폼
+overlayParameters	调整像素化材质参数	ピクセル化の材質パラメータを調整	Adjust pixelation parameters	픽셀화 머티리얼 파라미터 조정
+meshReference	引用遮罩材质的网格	マスク材質を参照するメッシュ	Meshes using mask materials	마스크 재질을 참조하는 메시
+overlaySection	停绘遮罩分段（手动）	マスク区画を非描画（手動）	Skip overlay section (manual)	마스크 섹션 그리기 중지 (수동)
+componentSlots	替换组件遮罩材质槽（手动）	コンポーネントのマスク材質を置換（手動）	Replace component mask material (manual)	컴포넌트 마스크 재질 교체 (수동)
+componentReference	覆盖遮罩材质的蓝图组件	マスク材質を指定するコンポーネント	Blueprint component material overrides	마스크 재질을 지정하는 블루프린트 컴포넌트
+restoreAll	恢复全部修改	すべての変更を元に戻す	Undo all changes	모든 변경 사항 복원
+restoredBatches	已恢复批次	復元済みの変更履歴	Batches restored	복원된 변경 묶음
+recommendedSection	停绘遮罩分段	マスク部分を非描画	Skip mask section	마스크 섹션 그리기 생략
+recommendedSlots	替换遮罩材质槽	マスク材質を置換	Replace mask material slots	마스크 재질 슬롯 교체
+shareOffline	网络位置不可用。请确认映射已连接，或输入完整共享路径。	ネットワークの場所に接続できません。接続を確認するか、共有パスを入力してください。	Network location unavailable. Check the connection or enter the full share path.	네트워크 위치에 연결할 수 없습니다. 연결을 확인하거나 공유 경로를 입력하세요.
+pathDenied	当前账户无法访问该位置。请确认目录权限和网络共享登录状态。	アクセスできません。フォルダーの権限と共有先の認証を確認してください。	Access denied. Check folder permissions and share credentials.	접근할 수 없습니다. 폴더 권한과 공유 인증 상태를 확인하세요.
+buildPak	导入材质并安装 PAK	材質を読み込んで PAK を適用	Import material and install PAK	머티리얼 가져오기 및 PAK 설치
+pakCandidate	清单候选	マニフェスト候補	Manifest candidate	매니페스트 후보
+cookCandidate	可制作替换材质	置換材質の作成候補	Replacement material candidate	교체 재질 후보
+ioOverride	主资源使用 IoStore；传统 PAK 覆盖材质尚未验证。	主アセットは IoStore 形式です。PAK による材質置換は未確認です。	Main assets use IoStore. Material overrides via legacy PAK are unverified.	주 리소스는 IoStore 형식이며 PAK 재질 교체는 미검증입니다.
+pakUnknown	可制作挂载测试包；游戏是否接受额外 PAK 尚待运行验证。	追加 PAK のマウントは実行時の確認が必要です。	An extra PAK requires a runtime mount test.	추가 PAK 마운트는 실행 중 확인이 필요합니다.
+signedPak	检测到签名，额外 PAK 可能被拒绝。	署名あり。追加 PAK が拒否される可能性があります。	Signature detected. Extra PAK files may be rejected.	서명이 감지되어 추가 PAK가 거부될 수 있습니다.
+noManifestTarget	未发现提供目标路径的明文清单条目。	平文マニフェストに対象パスが見つかりません。	No target path found in plaintext manifests.	평문 매니페스트에서 대상 경로를 찾지 못했습니다.
+probeOnly	已生成挂载测试包	マウントテスト用 PAK を作成	Mount probe created	마운트 테스트 파일 생성
+needCook	已生成测试包及材质工程	テスト PAK と材質プロジェクトを作成	Probe and material project created	테스트 PAK와 재질 프로젝트 생성
+builtPak	已生成待实测的材质 PAK	実機確認待ちの材質 PAK を作成	Material PAK built, runtime test pending	재질 PAK 생성, 실행 검증 필요
+cookVersion	需要匹配版本的 Unreal Editor	必要な Unreal Editor バージョン	Required Unreal Editor version	필요한 Unreal Editor 버전
+probeMounted	游戏日志已确认挂载测试包。	ログでテスト PAK のマウントを確認。	Game log confirms the probe was mounted.	로그에서 테스트 PAK 마운트를 확인했습니다.
+probeRejected	游戏日志显示测试包挂载失败。	ログにテスト PAK のマウント失敗を記録。	Game log reports a failed probe mount.	로그에 테스트 PAK 마운트 실패가 기록되었습니다.
+probePresent	已找到本游戏测试包，索引和内容校验通过；尚无运行时挂载记录。	テスト PAK を検証済み。マウント記録は未確認。	Probe found and verified. Runtime mount not confirmed.	테스트 PAK 검증 완료. 실행 중 마운트는 미확인입니다.
+probeAbsent	游戏 Paks 目录中未找到挂载测试包。	ゲームの Paks にテスト PAK がありません。	Mount probe absent from the game Paks folder.	게임 Paks 폴더에 테스트 PAK가 없습니다.
+probeInvalid	同名测试包与本游戏不匹配或内容已改变。	テスト PAK の対象または内容が一致しません。	Probe content or target game does not match.	테스트 PAK의 내용 또는 대상 게임이 다릅니다.
+exportCooked	导出材质文件	材質ファイルを書き出す	Export cooked material	재질 파일 내보내기
+replaceCooked	使用兼容材质生成并安装补丁	互換材質でパッチを作成・適用	Build and install patch from compatible material	호환 재질로 패치 생성 및 적용
+cookedScalar	将遮罩强度或透明度设为零	マスク強度または不透明度をゼロにする	Set mask strength or opacity to zero	마스크 강도 또는 불투명도를 0으로 설정
+cookedMenu	右键点击材质可导出或导入兼容的 cooked 材质。	材質を右クリックして書き出すか、互換性のある調理済み材質を読み込めます。	Right-click a material to export it or import a compatible cooked replacement.	재질을 우클릭하여 내보내거나 호환되는 쿠킹 재질을 가져올 수 있습니다.
+jsonSkipped	已跳过 JSON，保留原始材质文件	JSON をスキップ、元の材質ファイルを保持	Skipped JSON; original material files retained	JSON 생략, 원본 재질 파일 보존
+replacementRequired	已从清单找到目标。请选择一个目标并导入同路径、兼容游戏版本的已烘焙替换材质。	対象を選び、同じパスでゲームと互換性のある調理済みの置換材質を読み込んでください。	Select one target and import a compatible cooked replacement with the same asset path.	대상 하나를 선택하고 경로와 게임 버전이 일치하는 쿠킹된 대체 머티리얼을 가져오세요.
+installedCooked	材质补丁位置	材質パッチの保存先	Material patch location	머티리얼 패치 위치
+nativeLookup	停用可选材质加载（EXE）	任意の材質読み込みを無効化（EXE）	Disable optional material lookup (EXE)	선택적 머티리얼 로드 비활성화 (EXE)
+nativeRedirect	重定向到游戏自带的隐藏材质（PAK）	ゲーム内の非表示材質へ転送（PAK）	Redirect to bundled hidden material (PAK)	게임 내 숨김 머티리얼로 변경 (PAK)
+methodChoice	处理方式可单选或同时勾选。点击清除效果后应用。	処理方法は複数選択できます。選択後に適用してください。	Select one or both methods, then apply.	처리 방법을 하나 또는 둘 다 선택한 후 적용하세요.
+noExeMaterialPath	EXE 中未找到目标材质路径	EXE 内に対象材質のパスなし	Target material path not found in EXE	EXE에서 대상 머티리얼 경로를 찾을 수 없음
