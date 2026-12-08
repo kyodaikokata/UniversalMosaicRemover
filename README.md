@@ -22,6 +22,8 @@ Universal Mosaic Remover is a Windows x64 tool for finding and disabling mosaic 
 2. Review the asset path and proposed edit. Select one or more available methods and click **Apply selected**. Name matches alone do not establish what an asset draws.
 3. Check the same scene in the game. Close the game before applying or restoring changes. The tool keeps backups beside modified files and provides a restore action.
 
+On startup the app checks this repository’s latest stable GitHub Release in the background. A newer version prompts you to open the Windows download or release page.
+
 ## Build from source
 
 On Windows x64, install the .NET 10 SDK and 64-bit Python 3.13 with the Windows Python launcher. Run these commands from the repository root. Setup installs the Python dependencies into a local virtual environment.

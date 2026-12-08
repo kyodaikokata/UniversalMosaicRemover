@@ -129,3 +129,5 @@ nativeLookup	停用可选材质加载（EXE）	任意の材質読み込みを無
 nativeRedirect	重定向到游戏自带的隐藏材质（PAK）	ゲーム内の非表示材質へ転送（PAK）	Redirect to bundled hidden material (PAK)	게임 내 숨김 머티리얼로 변경 (PAK)
 methodChoice	处理方式可单选或同时勾选。点击清除效果后应用。	処理方法は複数選択できます。選択後に適用してください。	Select one or both methods, then apply.	처리 방법을 하나 또는 둘 다 선택한 후 적용하세요.
 noExeMaterialPath	EXE 中未找到目标材质路径	EXE 内に対象材質のパスなし	Target material path not found in EXE	EXE에서 대상 머티리얼 경로를 찾을 수 없음
+updateTitle	发现新版本	新しいバージョンがあります	Update available	새 버전이 있습니다
+updatePrompt	当前版本 {0}，GitHub 已发布 {1}。现在打开下载链接吗？	現在のバージョンは {0} です。GitHub で {1} が公開されました。ダウンロードリンクを開きますか？	You are using {0}. Version {1} is available on GitHub. Open the download link?	현재 버전은 {0}이며 GitHub에 {1} 버전이 출시되었습니다. 다운로드 링크를 열까요?

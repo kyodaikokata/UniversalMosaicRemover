@@ -146,6 +146,18 @@ internal sealed class ToolWindow : Form
             try { Directory.CreateDirectory(Path.GetDirectoryName(Settings)!); File.WriteAllText(Settings,Codes[language]); } catch(IOException) {} catch(UnauthorizedAccessException) {}
         };
         SetLanguage();
+        var updateLifetime = new CancellationTokenSource();
+        FormClosed += (_,_) => { updateLifetime.Cancel(); updateLifetime.Dispose(); };
+        Shown += async (_,_) => {
+            var current = typeof(ToolWindow).Assembly.GetName().Version!;
+            var update = await ReleaseChecker.CheckAsync(current, updateLifetime.Token);
+            if (update == null || IsDisposed || Disposing) return;
+            var message = string.Format(T("updatePrompt"), current.ToString(3), update.Tag);
+            if (MessageBox.Show(this, message, T("updateTitle"), MessageBoxButtons.YesNo,
+                MessageBoxIcon.Information) != DialogResult.Yes) return;
+            try { Process.Start(new ProcessStartInfo(update.Download.AbsoluteUri){UseShellExecute=true}); }
+            catch (System.ComponentModel.Win32Exception) { MessageBox.Show(this, update.Download.AbsoluteUri, T("updateTitle")); }
+        };
         Shown+=async (_,_)=>{if(!string.IsNullOrWhiteSpace(game.Text)) await Run("scan");};
         FormClosing+=(_,e)=>e.Cancel=busy;
     }
