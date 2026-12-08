@@ -35,3 +35,9 @@ Universal Mosaic Remover 是 Windows x64 上的游戏效果修改工具，用来
 ~~~
 
 项目代码采用 [MIT 许可证](LICENSE)。内置 glTF 材质模板单独采用 CC BY 4.0，详见[署名说明](src/materials/NOTICE.txt)。
+
+## 鸣谢
+
+感谢 trimmerpop 的开源项目 [Demosaic_colMask](https://github.com/trimmerpop/Demosaic_colMask)。Universal Mosaic Remover 的 Unity 支持沿用了该项目的 Shader 搜索关键词，也参考了它通过修改 `colMask` 关闭马赛克渲染的做法。
+
+作者负责需求、方案取舍和实际测试，大部分代码由 AI 根据作者的反馈编写和修改。

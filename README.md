@@ -35,3 +35,9 @@ On Windows x64, install the .NET 10 SDK and 64-bit Python 3.13 with the Windows 
 ~~~
 
 The project code uses the [MIT License](LICENSE). The bundled glTF material template has separate [CC BY 4.0 attribution](src/materials/NOTICE.txt).
+
+## Acknowledgments
+
+Thank you to trimmerpop for [Demosaic_colMask](https://github.com/trimmerpop/Demosaic_colMask). Its shader search keywords and its use of `colMask` to disable mosaic rendering informed the Unity support in Universal Mosaic Remover.
+
+The author defined the requirements, chose the implementation approach, and tested the tool in practice. AI wrote and revised most of the code based on feedback from the author.

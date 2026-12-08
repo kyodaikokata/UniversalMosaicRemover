@@ -35,3 +35,9 @@ Windows x64 に .NET 10 SDK と、Windows 用 Python ランチャー付きの 64
 ~~~
 
 プロジェクトのコードは [MIT ライセンス](LICENSE) です。同梱の glTF マテリアルテンプレートには CC BY 4.0 が適用されます。[クレジット](src/materials/NOTICE.txt)
+
+## 謝辞
+
+[Demosaic_colMask](https://github.com/trimmerpop/Demosaic_colMask) の作者 trimmerpop 氏に感謝します。Universal Mosaic Remover の Unity 対応では、同プロジェクトのシェーダー検索キーワードを採用し、`colMask` を変更してモザイクの描画を無効にする手法を参考にしました。
+
+作者が要件を定め、実装方針を選び、実際に動作を確認しました。コードの大部分は、作者からのフィードバックをもとに AI が作成・修正しました。

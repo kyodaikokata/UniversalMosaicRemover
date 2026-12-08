@@ -35,3 +35,9 @@ Windows x64에 .NET 10 SDK와 Windows Python 런처가 포함된 64비트 Python
 ~~~
 
 프로젝트 코드는 [MIT 라이선스](LICENSE)를 따릅니다. 포함된 glTF 머티리얼 템플릿에는 CC BY 4.0이 적용됩니다. [저작자 표시](src/materials/NOTICE.txt)
+
+## 감사의 글
+
+[Demosaic_colMask](https://github.com/trimmerpop/Demosaic_colMask)를 개발한 trimmerpop 님께 감사드립니다. Universal Mosaic Remover의 Unity 지원 기능에는 이 프로젝트의 셰이더 검색 키워드를 사용했으며, `colMask`를 변경해 모자이크 렌더링을 끄는 방식도 참고했습니다.
+
+개발자는 요구 사항을 정하고 구현 방식을 선택했으며 도구를 직접 테스트했습니다. AI는 개발자의 피드백을 바탕으로 코드 대부분을 작성하고 수정했습니다.
