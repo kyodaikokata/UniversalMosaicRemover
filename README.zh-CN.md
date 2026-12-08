@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Universal Mosaic Remover 是 Windows x64 上的游戏效果修改工具，用来查找并关闭游戏运行时叠加的马赛克。界面支持简体中文、日语、英语和韩语。
+Universal Mosaic Remover 是一款适用于 Windows x64 的开源游戏去马赛克工具，可在部分 Unity、Unreal Engine（虚幻引擎）、Godot、RPG Maker 和 RPG Developer Bakin 游戏中关闭运行时马赛克效果。工具可按引擎识别对应的着色器、材质或遮罩。界面支持简体中文、日语、英语和韩语。
 
 **哪些马赛克能去掉？** 如果遮挡来自独立的着色器、材质、覆盖图或专用网格，关闭它有机会显示底下的原画。若马赛克已经画进 2D 插画、精灵图、视频帧或 3D 模型贴图，文件里就没有可供还原的原始像素。模型制作时省略的几何细节也无法补回。
 

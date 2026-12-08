@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Universal Mosaic Remover is a Windows x64 tool for finding and disabling mosaic effects applied while a game is running. Its interface supports English, Simplified Chinese, Japanese and Korean.
+Universal Mosaic Remover is an open-source Windows x64 game modding tool for disabling runtime mosaic effects in supported Unity, Unreal Engine, Godot, RPG Maker and RPG Developer Bakin games. It can identify mosaic shaders, materials or overlays depending on the engine. Its interface supports English, Simplified Chinese, Japanese and Korean.
 
 **What can it remove?** A separate shader, material, overlay or dedicated mesh can sometimes be disabled to reveal the artwork beneath it. If the mosaic is baked into a 2D illustration, sprite, video frame or 3D texture, the original pixels are unavailable. The tool also cannot reconstruct geometry omitted from a 3D model.
 

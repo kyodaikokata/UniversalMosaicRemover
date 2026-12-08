@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Universal Mosaic Remover는 게임 실행 중 화면에 덧씌워지는 모자이크 효과를 찾아 끄는 Windows x64용 도구입니다. 한국어, 중국어 간체, 일본어, 영어 UI를 제공합니다.
+Universal Mosaic Remover는 Windows x64용 오픈 소스 게임 모자이크 제거 도구입니다. Unity, Unreal Engine(언리얼 엔진), Godot, RPG Maker(쯔꾸르), RPG Developer Bakin으로 만든 일부 게임에서 엔진에 따라 셰이더, 머티리얼 또는 오버레이를 찾아 실행 중에 덧씌워지는 모자이크 효과를 끌 수 있습니다. 한국어, 중국어 간체, 일본어, 영어 UI를 제공합니다.
 
 **어떤 모자이크를 제거할 수 있나요?** 별도의 셰이더, 머티리얼, 오버레이 이미지 또는 전용 메시로 가린 경우에는 해당 효과를 꺼서 아래의 원본을 볼 수 있습니다. 2D 일러스트, 스프라이트, 동영상 프레임이나 3D 모델의 텍스처 자체에 모자이크가 들어 있으면 원래 픽셀을 복원할 수 없습니다. 모델에 처음부터 없는 형상도 복원할 수 없습니다.
 
